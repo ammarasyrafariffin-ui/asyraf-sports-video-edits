@@ -1,0 +1,102 @@
+[
+ {
+  "from": 86,
+  "frames": 42,
+  "src": "broll/00.mp4"
+ },
+ {
+  "from": 128,
+  "frames": 36,
+  "src": "broll/01.mp4"
+ },
+ {
+  "from": 164,
+  "frames": 41,
+  "src": "broll/02.mp4"
+ },
+ {
+  "from": 315,
+  "frames": 47,
+  "src": "broll/03.mp4"
+ },
+ {
+  "from": 663,
+  "frames": 57,
+  "src": "broll/04.mp4"
+ },
+ {
+  "from": 720,
+  "frames": 93,
+  "src": "broll/05.jpg"
+ },
+ {
+  "from": 965,
+  "frames": 72,
+  "src": "broll/06.mp4"
+ },
+ {
+  "from": 1084,
+  "frames": 41,
+  "src": "broll/07.mp4"
+ },
+ {
+  "from": 1125,
+  "frames": 20,
+  "src": "broll/08.jpg"
+ },
+ {
+  "from": 1145,
+  "frames": 21,
+  "src": "broll/09.mp4"
+ },
+ {
+  "from": 1224,
+  "frames": 55,
+  "src": "broll/10.mp4"
+ },
+ {
+  "from": 1279,
+  "frames": 31,
+  "src": "broll/11.mp4"
+ },
+ {
+  "from": 1310,
+  "frames": 78,
+  "src": "broll/12.mp4"
+ },
+ {
+  "from": 1388,
+  "frames": 52,
+  "src": "broll/13.mp4"
+ },
+ {
+  "from": 1440,
+  "frames": 65,
+  "src": "broll/14.mp4"
+ },
+ {
+  "from": 1505,
+  "frames": 39,
+  "src": "broll/15.mp4"
+ },
+ {
+  "from": 1544,
+  "frames": 80,
+  "src": "broll/16.mp4"
+ },
+ {
+  "from": 1899,
+  "frames": 56,
+  "src": "broll/17.mp4"
+ },
+ {
+  "from": 1955,
+  "frames": 44,
+  "src": "broll/18.jpg"
+ },
+ {
+  "from": 2117,
+  "frames": 71,
+  "src": "broll/19.mp4"
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {"from": 18, "until": 20, "src": "v1.mov", "ss": 2.0},
+ {"from": 20, "until": 22, "src": "v2.mov", "ss": 6.2},
+ {"from": 22, "until": 25, "src": "v2.mov", "ss": 8.2},
+ {"from": 35, "until": 38, "src": "v1.mov", "ss": 28.2},
+ {"from": 68, "until": 72, "src": "v2.mov", "ss": 19.55},
+ {"from": 72, "until": 74, "src": "5709.jpg"},
+ {"from": 89, "until": 96, "src": "v1.mov", "ss": 30.0},
+ {"from": 102, "until": 105, "src": "v2.mov", "ss": 10.2},
+ {"from": 105, "until": 107, "src": "5711.jpg"},
+ {"from": 107, "until": 111, "src": "v5.mp4", "ss": 22.5},
+ {"from": 116, "until": 121, "src": "v2.mov", "ss": 2.7},
+ {"from": 121, "until": 124, "src": "v2.mov", "ss": 8.0},
+ {"from": 124, "until": 130, "src": "v1.mov", "ss": 4.0},
+ {"from": 130, "until": 134, "src": "v1.mov", "ss": 12.6},
+ {"from": 134, "until": 142, "src": "v1.mov", "ss": 32.4},
+ {"from": 142, "until": 146, "src": "v2.mov", "ss": 25.0},
+ {"from": 146, "until": 150, "src": "v2.mov", "ss": 13.2},
+ {"from": 177, "until": 182, "src": "v5.mp4", "ss": 17.9, "speed": 0.8},
+ {"from": 182, "until": 186, "src": "5710.jpg"},
+ {"from": 194, "until": 199, "src": "v2.mov", "ss": 0.0}
+]

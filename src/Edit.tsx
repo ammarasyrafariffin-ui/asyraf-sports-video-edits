@@ -1,7 +1,7 @@
 import "@fontsource/montserrat/800.css";
 import "@fontsource/montserrat/900.css";
 import type {CSSProperties, ReactNode} from "react";
-import {AbsoluteFill, Easing, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from "remotion";
+import {AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from "remotion";
 
 export type Word = {i: number; text: string; start: number; end: number};
 // `from`, `to`, `at` and `strikeAt` are word numbers from the transcript, so graphics follow the speech if the cut changes.
@@ -16,9 +16,11 @@ export type Graphic = {
   items?: {at: number; text: string}[];
   colors?: [string, string];
 };
+export type Shot = {from: number; frames: number; src: string};
 export type EditProps = {
   edit: {duration: number; words: Word[]; cuts: number[]} | null;
   graphics: Graphic[];
+  broll: Shot[];
   guides: boolean;
 };
 
@@ -26,8 +28,8 @@ export type EditProps = {
 // Everything with text stays inside this box; it is symmetric so centred text looks centred.
 export const SAFE = {top: 250, bottom: 420, side: 130};
 const WIDTH = 1080 - SAFE.side * 2;
-const ACCENT = "#FFE14D";
-const ORANGE = "#FF5A1F";
+// Asyraf Sports logo colours: orange #FF914D with white.
+const ACCENT = "#FF914D";
 const FONT = "Montserrat, sans-serif";
 const SHADOW = "0 4px 0 rgba(0,0,0,.55), 0 0 26px rgba(0,0,0,.7)";
 const clamp = {extrapolateLeft: "clamp", extrapolateRight: "clamp"} as const;
@@ -150,13 +152,26 @@ const Card = ({g, length, at}: {g: Graphic; length: number; at: (word: number) =
   return (
     <div style={{...box, transform: `translateY(${(1 - inn) * -50}px)`}}>
       <Sub>{g.sub}</Sub>
-      <div style={{fontWeight: 900, fontSize: fit(text, 96, 0.66), lineHeight: 1.15, color: "white", textShadow: SHADOW, marginTop: 6}}>{text}</div>
-      <div style={{height: 12, width: 460 * wipe, background: ORANGE, borderRadius: 6, marginTop: 10}} />
+      <div style={{fontWeight: 900, fontSize: fit(text, 96, 0.66), lineHeight: 1.15, color: "white", textShadow: SHADOW, marginTop: 6}}>
+        {text.startsWith("Asyraf ") ? <><span style={{color: ACCENT}}>Asyraf</span>{text.slice(6)}</> : text}
+      </div>
+      <div style={{height: 12, width: 460 * wipe, background: ACCENT, borderRadius: 6, marginTop: 10}} />
     </div>
   );
 };
 
-export const Edit = ({edit, graphics, guides}: EditProps) => {
+// Full-screen product shot over the talking head: a quick settle on the cut, then a slow push.
+const BRoll = ({src, frames}: {src: string; frames: number}) => {
+  const frame = useCurrentFrame();
+  const settle = interpolate(frame, [0, 7], [0.09, 0], {...clamp, easing: Easing.out(Easing.cubic)});
+  const push = /\.jpg$/.test(src) ? 0.09 : 0.04;
+  const style: CSSProperties = {width: "100%", height: "100%", objectFit: "cover", transform: `scale(${1 + settle + (push * frame) / Math.max(frames, 60)})`};
+  return <AbsoluteFill style={{background: "black", overflow: "hidden"}}>{/\.jpg$/.test(src) ? <Img src={staticFile(src)} style={style} /> : <OffthreadVideo muted src={staticFile(src)} style={style} />}
+      <AbsoluteFill style={{background: "linear-gradient(to bottom, rgba(0,0,0,.45) 0%, rgba(0,0,0,.4) 22%, rgba(0,0,0,0) 36%)"}} />
+    </AbsoluteFill>;
+};
+
+export const Edit = ({edit, graphics, broll, guides}: EditProps) => {
   const frame = useCurrentFrame();
   const {fps, durationInFrames} = useVideoConfig();
   if (!edit) return null;
@@ -171,6 +186,11 @@ export const Edit = ({edit, graphics, guides}: EditProps) => {
       <AbsoluteFill style={{transform: `scale(${zoom})`, transformOrigin: "50% 55%"}}>
         <OffthreadVideo src={staticFile("cut.mp4")} style={{width: "100%", height: "100%", objectFit: "cover"}} />
       </AbsoluteFill>
+      {broll.map((b) => (
+        <Sequence key={b.src} from={b.from} durationInFrames={b.frames}>
+          <BRoll src={b.src} frames={b.frames} />
+        </Sequence>
+      ))}
       <AbsoluteFill style={{background: "linear-gradient(to bottom, rgba(0,0,0,.5) 0%, rgba(0,0,0,.3) 20%, rgba(0,0,0,0) 30%)"}} />
       {graphics.map((g, i) => {
         const a = Math.round(first(g.from).start * fps);
@@ -183,7 +203,7 @@ export const Edit = ({edit, graphics, guides}: EditProps) => {
         );
       })}
       <Captions words={edit.words} />
-      <div style={{position: "absolute", left: 0, top: 0, height: 10, width: `${(100 * (frame + 1)) / durationInFrames}%`, background: ORANGE}} />
+      <div style={{position: "absolute", left: 0, top: 0, height: 10, width: `${(100 * (frame + 1)) / durationInFrames}%`, background: ACCENT}} />
       {guides && <div style={{position: "absolute", top: SAFE.top, bottom: SAFE.bottom, left: SAFE.side, right: SAFE.side, border: "4px dashed cyan"}} />}
     </AbsoluteFill>
   );

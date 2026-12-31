@@ -11,11 +11,12 @@ export const Root = () => (
     height={1920}
     fps={30}
     durationInFrames={300}
-    defaultProps={{edit: null, graphics: [], guides: false} as EditProps}
+    defaultProps={{edit: null, graphics: [], broll: [], guides: false} as EditProps}
     calculateMetadata={async ({props}) => {
       const edit = await load("edit.json");
       const graphics = await load("graphics.json");
-      return {durationInFrames: Math.max(1, Math.round(edit.duration * 30)), props: {...props, edit, graphics}};
+      const broll = await load("broll-shots.json");
+      return {durationInFrames: Math.max(1, Math.round(edit.duration * 30)), props: {...props, edit, graphics, broll}};
     }}
   />
 );
