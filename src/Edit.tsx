@@ -6,7 +6,7 @@ import {AbsoluteFill, Easing, Freeze, Img, interpolate, OffthreadVideo, Sequence
 export type Word = {i: number; text: string; start: number; end: number};
 // `from`, `to`, `at` and `strikeAt` are word numbers from the transcript, so graphics follow the speech if the cut changes.
 export type Graphic = {
-  type: "title" | "callout" | "stat" | "strike" | "list" | "swatch";
+  type: "title" | "callout" | "stat" | "strike" | "list" | "swatch" | "logo";
   from: number;
   to: number;
   hold?: number;
@@ -169,9 +169,8 @@ const BRoll = ({src, frames}: {src: string; frames: number}) => {
     </AbsoluteFill>;
 };
 
-// Ending: the shop logo appears on `LOGO_WORD`, then glides to the centre over the blurred last frame.
+// Ending: the shop logo appears on the first word of the "logo" entry in graphics.json (or at the end if there is none), then glides to the centre over the blurred last frame.
 export const OUTRO_FRAMES = 48;
-const LOGO_WORD = 203;
 const EndLogo = ({hold}: {hold: number}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -198,7 +197,8 @@ export const Edit = ({edit, graphics, broll, guides}: EditProps) => {
   const n = Math.max(0, edit.cuts.filter((c) => Math.round(c * fps) <= frame).length - 1);
   const since = frame - Math.round(edit.cuts[n] * fps);
   const mainFrames = durationInFrames - OUTRO_FRAMES;
-  const logoAt = Math.round(first(LOGO_WORD).start * fps);
+  const logo = graphics.find((g) => g.type === "logo");
+  const logoAt = logo ? Math.round(first(logo.from).start * fps) : mainFrames;
   const fade = interpolate(frame, [mainFrames, mainFrames + 14], [0, 1], clamp);
   const zoom = (n % 2 ? 1.09 : 1) + Math.min(0.03, since * 0.00025);
   return (
@@ -219,7 +219,7 @@ export const Edit = ({edit, graphics, broll, guides}: EditProps) => {
         </Sequence>
       ))}
       <AbsoluteFill style={{background: "linear-gradient(to bottom, rgba(0,0,0,.5) 0%, rgba(0,0,0,.3) 20%, rgba(0,0,0,0) 30%)"}} />
-      {graphics.map((g, i) => {
+      {graphics.filter((g) => g.type !== "logo").map((g, i) => {
         const a = Math.round(first(g.from).start * fps);
         const b = Math.min(mainFrames, Math.round((last(g.to).end + (g.hold ?? 0.15)) * fps));
         const length = Math.max(1, b - a);
