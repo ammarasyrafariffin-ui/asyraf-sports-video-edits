@@ -1,7 +1,7 @@
 import "@fontsource/montserrat/800.css";
 import "@fontsource/montserrat/900.css";
 import type {CSSProperties, ReactNode} from "react";
-import {AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from "remotion";
+import {AbsoluteFill, Easing, Freeze, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from "remotion";
 
 export type Word = {i: number; text: string; start: number; end: number};
 // `from`, `to`, `at` and `strikeAt` are word numbers from the transcript, so graphics follow the speech if the cut changes.
@@ -152,9 +152,7 @@ const Card = ({g, length, at}: {g: Graphic; length: number; at: (word: number) =
   return (
     <div style={{...box, transform: `translateY(${(1 - inn) * -50}px)`}}>
       <Sub>{g.sub}</Sub>
-      <div style={{fontWeight: 900, fontSize: fit(text, 96, 0.66), lineHeight: 1.15, color: "white", textShadow: SHADOW, marginTop: 6}}>
-        {text.startsWith("Asyraf ") ? <><span style={{color: ACCENT}}>Asyraf</span>{text.slice(6)}</> : text}
-      </div>
+      <div style={{fontWeight: 900, fontSize: fit(text, 96, 0.66), lineHeight: 1.15, color: "white", textShadow: SHADOW, marginTop: 6}}>{text}</div>
       <div style={{height: 12, width: 460 * wipe, background: ACCENT, borderRadius: 6, marginTop: 10}} />
     </div>
   );
@@ -171,6 +169,25 @@ const BRoll = ({src, frames}: {src: string; frames: number}) => {
     </AbsoluteFill>;
 };
 
+// Ending: the shop logo appears on `LOGO_WORD`, then glides to the centre over the blurred last frame.
+export const OUTRO_FRAMES = 48;
+const LOGO_WORD = 203;
+const EndLogo = ({hold}: {hold: number}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const inn = spring({frame, fps, config: {damping: 15, stiffness: 150}});
+  const move = interpolate(frame, [hold, hold + 16], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)});
+  const wipe = interpolate(frame, [5, 20], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)});
+  const width = 700 + (WIDTH - 700) * move;
+  return (
+    <div style={{position: "absolute", left: 0, right: 0, top: 365 + (960 - 365) * move, transform: `translateY(-50%) scale(${0.8 + 0.2 * inn})`, opacity: Math.min(1, inn), display: "flex", flexDirection: "column", alignItems: "center", fontFamily: FONT}}>
+      <Sub>Boleh dapatkan dekat</Sub>
+      <Img src={staticFile("logo.png")} style={{width, marginTop: 22, filter: "drop-shadow(0 4px 2px rgba(0,0,0,.55)) drop-shadow(0 0 18px rgba(0,0,0,.6))"}} />
+      <div style={{height: 10, width: width * 0.6 * wipe, background: ACCENT, borderRadius: 5, marginTop: 24}} />
+    </div>
+  );
+};
+
 export const Edit = ({edit, graphics, broll, guides}: EditProps) => {
   const frame = useCurrentFrame();
   const {fps, durationInFrames} = useVideoConfig();
@@ -180,11 +197,21 @@ export const Edit = ({edit, graphics, broll, guides}: EditProps) => {
   // Alternate the framing at each cut so jump cuts read as intentional, with a slow push inside each piece.
   const n = Math.max(0, edit.cuts.filter((c) => Math.round(c * fps) <= frame).length - 1);
   const since = frame - Math.round(edit.cuts[n] * fps);
+  const mainFrames = durationInFrames - OUTRO_FRAMES;
+  const logoAt = Math.round(first(LOGO_WORD).start * fps);
+  const fade = interpolate(frame, [mainFrames, mainFrames + 14], [0, 1], clamp);
   const zoom = (n % 2 ? 1.09 : 1) + Math.min(0.03, since * 0.00025);
   return (
     <AbsoluteFill style={{background: "black"}}>
       <AbsoluteFill style={{transform: `scale(${zoom})`, transformOrigin: "50% 55%"}}>
-        <OffthreadVideo src={staticFile("cut.mp4")} style={{width: "100%", height: "100%", objectFit: "cover"}} />
+        <Sequence durationInFrames={mainFrames}>
+          <OffthreadVideo src={staticFile("cut.mp4")} style={{width: "100%", height: "100%", objectFit: "cover"}} />
+        </Sequence>
+        <Sequence from={mainFrames}>
+          <Freeze frame={0}>
+            <OffthreadVideo muted startFrom={mainFrames - 1} src={staticFile("cut.mp4")} style={{width: "100%", height: "100%", objectFit: "cover", filter: `blur(${18 * fade}px) brightness(${1 - 0.6 * fade})`}} />
+          </Freeze>
+        </Sequence>
       </AbsoluteFill>
       {broll.map((b) => (
         <Sequence key={b.src} from={b.from} durationInFrames={b.frames}>
@@ -194,7 +221,7 @@ export const Edit = ({edit, graphics, broll, guides}: EditProps) => {
       <AbsoluteFill style={{background: "linear-gradient(to bottom, rgba(0,0,0,.5) 0%, rgba(0,0,0,.3) 20%, rgba(0,0,0,0) 30%)"}} />
       {graphics.map((g, i) => {
         const a = Math.round(first(g.from).start * fps);
-        const b = Math.min(durationInFrames, Math.round((last(g.to).end + (g.hold ?? 0.15)) * fps));
+        const b = Math.min(mainFrames, Math.round((last(g.to).end + (g.hold ?? 0.15)) * fps));
         const length = Math.max(1, b - a);
         return (
           <Sequence key={i} from={a} durationInFrames={length}>
@@ -202,7 +229,12 @@ export const Edit = ({edit, graphics, broll, guides}: EditProps) => {
           </Sequence>
         );
       })}
-      <Captions words={edit.words} />
+      <Sequence durationInFrames={mainFrames}>
+        <Captions words={edit.words} />
+      </Sequence>
+      <Sequence from={logoAt}>
+        <EndLogo hold={mainFrames - logoAt} />
+      </Sequence>
       <div style={{position: "absolute", left: 0, top: 0, height: 10, width: `${(100 * (frame + 1)) / durationInFrames}%`, background: ACCENT}} />
       {guides && <div style={{position: "absolute", top: SAFE.top, bottom: SAFE.bottom, left: SAFE.side, right: SAFE.side, border: "4px dashed cyan"}} />}
     </AbsoluteFill>

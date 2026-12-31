@@ -1,5 +1,5 @@
 import {Composition, staticFile} from "remotion";
-import {Edit, EditProps} from "./Edit";
+import {Edit, EditProps, OUTRO_FRAMES} from "./Edit";
 
 const load = async (f: string) => (await fetch(staticFile(f))).json();
 
@@ -16,7 +16,7 @@ export const Root = () => (
       const edit = await load("edit.json");
       const graphics = await load("graphics.json");
       const broll = await load("broll-shots.json");
-      return {durationInFrames: Math.max(1, Math.round(edit.duration * 30)), props: {...props, edit, graphics, broll}};
+      return {durationInFrames: Math.max(1, Math.round(edit.duration * 30) + OUTRO_FRAMES), props: {...props, edit, graphics, broll}};
     }}
   />
 );

@@ -8,6 +8,5 @@
  {"type":"swatch","from":130,"to":132,"text":"Silver Aqua","sub":"Warna 2","colors":["#B9BEC6","#4FD1C0"]},
  {"type":"list","from":135,"to":157,"items":[{"at":135,"text":"Upper: Kangaroo Leather"},{"at":143,"text":"Tepi: Mesh"}]},
  {"type":"callout","from":176,"to":189,"text":"Ikut bentuk kaki","sub":"Lagi lama pakai, lagi lembut"},
- {"type":"stat","from":191,"to":198,"text":"37 – 46","sub":"Size available"},
- {"type":"title","from":203,"to":209,"hold":0.6,"text":"Asyraf Sports","sub":"Boleh dapatkan dekat"}
+ {"type":"stat","from":191,"to":198,"text":"37 – 46","sub":"Size available"}
 ]

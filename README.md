@@ -2,7 +2,7 @@
 
 ## IMG_0936 – Ortuseight Catalyst Vision V6 K-Leather
 
-`out/IMG_0936_edit_v2.mp4` is the current 1080x1920 video, with B-roll and Asyraf Sports colours. `out/IMG_0936_edit.mp4` is the first version, without B-roll.
+`out/IMG_0936_edit_v3.mp4` is the current 1080x1920 video, with B-roll, Asyraf Sports colours and the logo ending. `out/IMG_0936_edit_v2.mp4` is the same without the logo ending. `out/IMG_0936_edit.mp4` is the first version, without B-roll.
 
 | File | What it holds |
 | --- | --- |
@@ -22,7 +22,7 @@ mkdir -p work
 python scripts/transcribe.py IMG_0936.MOV work/words.json   # or: cp transcript.json work/words.json
 python scripts/cut.py IMG_0936.MOV work/words.json --fixes fixes.json --keep 7,8,119-127 --drop 0-6,24,110,133,137
 python scripts/broll.py broll-files                         # folder with the B-roll videos and photos
-CRF=20 scripts/render.sh out/IMG_0936_edit_v2.mp4           # add --guides to draw the safe zone
+CRF=20 scripts/render.sh out/IMG_0936_edit_v3.mp4           # add --guides to draw the safe zone
 ```
 
 For another video, start with `cut.py --plan-only` and read the list of removed words before cutting.
