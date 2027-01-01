@@ -1,137 +1,87 @@
 [
  {
-  "from": 235,
-  "frames": 49,
-  "src": "broll/00.mp4"
+  "from": 121,
+  "frames": 45,
+  "src": "broll/00.jpg"
  },
  {
-  "from": 284,
-  "frames": 57,
+  "from": 275,
+  "frames": 42,
   "src": "broll/01.mp4"
  },
  {
-  "from": 341,
-  "frames": 72,
+  "from": 437,
+  "frames": 52,
   "src": "broll/02.mp4"
  },
  {
-  "from": 532,
-  "frames": 57,
-  "src": "broll/03.jpg"
+  "from": 524,
+  "frames": 68,
+  "src": "broll/03.mp4"
  },
  {
-  "from": 741,
-  "frames": 83,
+  "from": 615,
+  "frames": 73,
   "src": "broll/04.mp4"
  },
  {
-  "from": 824,
-  "frames": 49,
-  "src": "broll/05.mp4"
+  "from": 768,
+  "frames": 70,
+  "src": "broll/05.jpg"
  },
  {
-  "from": 902,
-  "frames": 42,
+  "from": 907,
+  "frames": 72,
   "src": "broll/06.mp4"
  },
  {
-  "from": 944,
-  "frames": 60,
+  "from": 1038,
+  "frames": 48,
   "src": "broll/07.mp4"
  },
  {
-  "from": 1063,
-  "frames": 55,
+  "from": 1127,
+  "frames": 65,
   "src": "broll/08.mp4"
  },
  {
-  "from": 1118,
-  "frames": 46,
-  "src": "broll/09.mp4"
+  "from": 1243,
+  "frames": 52,
+  "src": "broll/09.jpg"
  },
  {
-  "from": 1164,
-  "frames": 38,
-  "src": "broll/10.mp4"
+  "from": 1336,
+  "frames": 68,
+  "src": "broll/10.jpg"
  },
  {
-  "from": 1202,
-  "frames": 69,
-  "src": "broll/11.mp4"
+  "from": 1428,
+  "frames": 68,
+  "src": "broll/11.jpg"
  },
  {
-  "from": 1323,
-  "frames": 47,
-  "src": "broll/12.mp4"
+  "from": 1496,
+  "frames": 56,
+  "src": "broll/12.jpg"
  },
  {
-  "from": 1543,
+  "from": 1687,
   "frames": 60,
   "src": "broll/13.mp4"
  },
  {
-  "from": 1603,
-  "frames": 60,
+  "from": 1747,
+  "frames": 55,
   "src": "broll/14.mp4"
  },
  {
-  "from": 1803,
-  "frames": 43,
+  "from": 1802,
+  "frames": 51,
   "src": "broll/15.mp4"
  },
  {
-  "from": 1879,
-  "frames": 69,
+  "from": 1853,
+  "frames": 39,
   "src": "broll/16.mp4"
- },
- {
-  "from": 2020,
-  "frames": 90,
-  "src": "broll/17.mp4"
- },
- {
-  "from": 2184,
-  "frames": 66,
-  "src": "broll/18.jpg"
- },
- {
-  "from": 2303,
-  "frames": 41,
-  "src": "broll/19.jpg"
- },
- {
-  "from": 2344,
-  "frames": 43,
-  "src": "broll/20.jpg"
- },
- {
-  "from": 2387,
-  "frames": 34,
-  "src": "broll/21.jpg"
- },
- {
-  "from": 2460,
-  "frames": 47,
-  "src": "broll/22.jpg"
- },
- {
-  "from": 2507,
-  "frames": 41,
-  "src": "broll/23.jpg"
- },
- {
-  "from": 2682,
-  "frames": 86,
-  "src": "broll/24.jpg"
- },
- {
-  "from": 2836,
-  "frames": 47,
-  "src": "broll/25.jpg"
- },
- {
-  "from": 2999,
-  "frames": 70,
-  "src": "broll/26.jpg"
  }
 ]

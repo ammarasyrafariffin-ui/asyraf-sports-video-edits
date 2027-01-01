@@ -2,9 +2,18 @@
 
 Panduan style dan langkah untuk video seterusnya ada dalam [`CLAUDE.md`](CLAUDE.md).
 
+## IMG_0943 – Ortuseight Forte Nexus
+
+`out/IMG_0943_edit.mp4` is the 1080x1920 video. The data files in the root belong to this video. Options used for the cut:
+
+```sh
+python scripts/cut.py IMG_0943.MOV work/words.json --fixes fixes.json --keep 149-164 --drop 0,1,36,59-65,101,102,188,189
+CRF=20 scripts/render.sh out/IMG_0943_edit.mp4
+```
+
 ## IMG_0937 – Ortuseight Jogosala Volta V3
 
-`out/IMG_0937_edit.mp4` is the 1080x1920 video. The data files in the root belong to this video. Options used for the cut:
+`out/IMG_0937_edit.mp4` is the 1080x1920 video. Its data files are in `projects/IMG_0937/`; copy them back to the root and `public/` first. Options used for the cut:
 
 ```sh
 python scripts/cut.py IMG_0937.MOV work/words.json --fixes fixes.json --keep 22-33,107-110,195-240,278-280 --drop 39,47,97-99,115,116,162-177,268-277
