@@ -42,7 +42,7 @@ const clean = (s: string) => s.replace(/[.,]+$/, "");
 // One-line caption pages: up to 3 words / 15 characters, broken at punctuation and before words that open a new phrase.
 const STARTERS = new Set(["so", "dan", "sebab", "tapi", "and", "paling", "lagi", "lagi-lagi", "color"]);
 // Whisper capitalises the first word of each phrase; these are capitalised for being names instead.
-const NAMES = /^(Ortuseight|Catalyst|Vision|V6|K-Leather|Kangaroo|Leather|RM[\d,]+|Asyraf|Sports)$/;
+const NAMES = /^(Ortuseight|Catalyst|Vision|V[36]|K-Leather|Kangaroo|Leather|RM[\d,]+|Asyraf|Sports|Jogosala|Volta|King|TikTok|MPFL|ACL|MCL|Pahang|Rangers|Filipe|Felipe|Souza)$/;
 const opensPhrase = (s: string) => STARTERS.has(clean(s).toLowerCase()) || (/^[A-Z]/.test(s) && !NAMES.test(clean(s)));
 const paginate = (words: Word[]) => {
   const pages: Word[][] = [];

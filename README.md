@@ -2,6 +2,15 @@
 
 Panduan style dan langkah untuk video seterusnya ada dalam [`CLAUDE.md`](CLAUDE.md).
 
+## IMG_0937 – Ortuseight Jogosala Volta V3
+
+`out/IMG_0937_edit.mp4` is the 1080x1920 video. The data files in the root belong to this video. Options used for the cut:
+
+```sh
+python scripts/cut.py IMG_0937.MOV work/words.json --fixes fixes.json --keep 22-33,107-110,195-240,278-280 --drop 39,47,97-99,115,116,162-177,268-277
+CRF=22 scripts/render.sh out/IMG_0937_edit.mp4
+```
+
 ## IMG_0936 – Ortuseight Catalyst Vision V6 K-Leather
 
 `out/IMG_0936_edit_v3.mp4` is the current 1080x1920 video, with B-roll, Asyraf Sports colours and the logo ending. `out/IMG_0936_edit_v2.mp4` is the same without the logo ending. `out/IMG_0936_edit.mp4` is the first version, without B-roll.
@@ -16,7 +25,7 @@ Panduan style dan langkah untuk video seterusnya ada dalam [`CLAUDE.md`](CLAUDE.
 
 ### Rebuild
 
-The raw video and B-roll files are not stored here. `broll.json` uses short names (v1.mov, v2.mov, v5.mp4) for the B-roll videos. Needs ffmpeg, Node, and Python with `openai-whisper`.
+The data files for this video are in `projects/IMG_0936/`; copy them back to the root and `public/` first. The raw video and B-roll files are not stored here. `broll.json` uses short names (v1.mov, v2.mov, v5.mp4) for the B-roll videos. Needs ffmpeg, Node, and Python with `openai-whisper`.
 
 ```sh
 npm install

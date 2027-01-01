@@ -73,7 +73,7 @@ $PY scripts/cut.py work/src/VIDEO.MOV work/words.json --fixes fixes.json --plan-
 **6. B-roll**
 
 - Buat contact sheet untuk setiap klip dan tengok dulu. Elakkan shot yang ada subtitle, logo besar, kilauan cahaya, atau model kasut lain.
-- Isi `broll.json`: `from`, `until` (nombor perkataan), `src`, `ss` (saat mula dalam klip), `speed` jika mahu slow motion. Gambar tak perlu `ss`.
+- Isi `broll.json`: `from`, `until` (nombor perkataan), `src`, `ss` (saat mula dalam klip), `speed` jika mahu slow motion. Gambar tak perlu `ss`; guna `x` (0 kiri, 1 kanan) untuk pilih bahagian yang dikekalkan dan `down` (piksel) supaya kepala tak tertutup grafik.
 - Jalankan `python3 scripts/broll.py work/broll`, kemudian semak setiap shot dari awal sampai habis.
 
 **7. Semak, kemudian render**

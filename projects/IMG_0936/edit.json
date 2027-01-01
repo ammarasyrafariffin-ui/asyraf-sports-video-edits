@@ -1,0 +1,1181 @@
+{
+ "fps": 30,
+ "duration": 77.5,
+ "words": [
+  {
+   "i": 7,
+   "text": "Okay,",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "i": 8,
+   "text": "hello",
+   "start": 0.26,
+   "end": 0.42
+  },
+  {
+   "i": 9,
+   "text": "gang,",
+   "start": 0.42,
+   "end": 0.62
+  },
+  {
+   "i": 10,
+   "text": "so,",
+   "start": 0.8,
+   "end": 0.9
+  },
+  {
+   "i": 11,
+   "text": "dekat",
+   "start": 1.0,
+   "end": 1.1
+  },
+  {
+   "i": 12,
+   "text": "depan",
+   "start": 1.1,
+   "end": 1.36
+  },
+  {
+   "i": 13,
+   "text": "korang",
+   "start": 1.36,
+   "end": 1.66
+  },
+  {
+   "i": 14,
+   "text": "ni,",
+   "start": 1.66,
+   "end": 1.82
+  },
+  {
+   "i": 15,
+   "text": "kita",
+   "start": 1.98,
+   "end": 2.14
+  },
+  {
+   "i": 16,
+   "text": "ada",
+   "start": 2.14,
+   "end": 2.4
+  },
+  {
+   "i": 17,
+   "text": "model",
+   "start": 2.4,
+   "end": 2.86
+  },
+  {
+   "i": 18,
+   "text": "Ortuseight",
+   "start": 2.86,
+   "end": 3.62
+  },
+  {
+   "i": 19,
+   "text": "Catalyst",
+   "start": 3.62,
+   "end": 4.26
+  },
+  {
+   "i": 20,
+   "text": "Vision",
+   "start": 4.26,
+   "end": 4.72
+  },
+  {
+   "i": 21,
+   "text": "V6",
+   "start": 4.72,
+   "end": 5.46
+  },
+  {
+   "i": 22,
+   "text": "K-Leather",
+   "start": 5.46,
+   "end": 5.86
+  },
+  {
+   "i": 25,
+   "text": "so,",
+   "start": 6.833,
+   "end": 7.007
+  },
+  {
+   "i": 26,
+   "text": "model",
+   "start": 7.167,
+   "end": 7.513
+  },
+  {
+   "i": 27,
+   "text": "ni,",
+   "start": 7.513,
+   "end": 7.833
+  },
+  {
+   "i": 28,
+   "text": "Satu-satunya",
+   "start": 8.173,
+   "end": 8.333
+  },
+  {
+   "i": 30,
+   "text": "model",
+   "start": 8.773,
+   "end": 9.113
+  },
+  {
+   "i": 31,
+   "text": "dekat",
+   "start": 9.113,
+   "end": 9.473
+  },
+  {
+   "i": 32,
+   "text": "dalam",
+   "start": 9.473,
+   "end": 9.693
+  },
+  {
+   "i": 33,
+   "text": "Ortuseight",
+   "start": 9.693,
+   "end": 10.273
+  },
+  {
+   "i": 34,
+   "text": "yang",
+   "start": 10.273,
+   "end": 10.493
+  },
+  {
+   "i": 35,
+   "text": "menggunakan",
+   "start": 10.493,
+   "end": 11.033
+  },
+  {
+   "i": 36,
+   "text": "Kangaroo",
+   "start": 11.033,
+   "end": 11.673
+  },
+  {
+   "i": 37,
+   "text": "Leather",
+   "start": 11.673,
+   "end": 12.073
+  },
+  {
+   "i": 38,
+   "text": "So,",
+   "start": 12.073,
+   "end": 12.36
+  },
+  {
+   "i": 39,
+   "text": "kalau",
+   "start": 12.46,
+   "end": 12.62
+  },
+  {
+   "i": 40,
+   "text": "korang",
+   "start": 12.62,
+   "end": 12.82
+  },
+  {
+   "i": 41,
+   "text": "tahu,",
+   "start": 12.82,
+   "end": 13.1
+  },
+  {
+   "i": 42,
+   "text": "K-Leather",
+   "start": 13.433,
+   "end": 13.507
+  },
+  {
+   "i": 44,
+   "text": "ni,",
+   "start": 13.867,
+   "end": 14.087
+  },
+  {
+   "i": 45,
+   "text": "kalau",
+   "start": 14.287,
+   "end": 14.407
+  },
+  {
+   "i": 46,
+   "text": "korang",
+   "start": 14.407,
+   "end": 14.647
+  },
+  {
+   "i": 47,
+   "text": "tengok",
+   "start": 14.647,
+   "end": 14.887
+  },
+  {
+   "i": 48,
+   "text": "brand",
+   "start": 14.887,
+   "end": 15.087
+  },
+  {
+   "i": 49,
+   "text": "lain,",
+   "start": 15.087,
+   "end": 15.367
+  },
+  {
+   "i": 50,
+   "text": "memang",
+   "start": 15.567,
+   "end": 15.767
+  },
+  {
+   "i": 51,
+   "text": "mahal",
+   "start": 15.767,
+   "end": 16.067
+  },
+  {
+   "i": 52,
+   "text": "lah",
+   "start": 16.067,
+   "end": 16.187
+  },
+  {
+   "i": 53,
+   "text": "Korang",
+   "start": 16.187,
+   "end": 16.507
+  },
+  {
+   "i": 54,
+   "text": "kena",
+   "start": 16.507,
+   "end": 16.747
+  },
+  {
+   "i": 55,
+   "text": "spend",
+   "start": 16.747,
+   "end": 17.107
+  },
+  {
+   "i": 56,
+   "text": "RM500",
+   "start": 17.107,
+   "end": 17.707
+  },
+  {
+   "i": 57,
+   "text": "ke",
+   "start": 17.707,
+   "end": 18.107
+  },
+  {
+   "i": 58,
+   "text": "RM1,000",
+   "start": 18.107,
+   "end": 18.347
+  },
+  {
+   "i": 60,
+   "text": "pun",
+   "start": 18.527,
+   "end": 18.907
+  },
+  {
+   "i": 61,
+   "text": "ada",
+   "start": 18.907,
+   "end": 19.207
+  },
+  {
+   "i": 62,
+   "text": "Tapi",
+   "start": 19.207,
+   "end": 19.753
+  },
+  {
+   "i": 63,
+   "text": "untuk",
+   "start": 19.753,
+   "end": 20.633
+  },
+  {
+   "i": 64,
+   "text": "Ortuseight",
+   "start": 20.633,
+   "end": 21.373
+  },
+  {
+   "i": 65,
+   "text": "punya",
+   "start": 21.373,
+   "end": 21.613
+  },
+  {
+   "i": 66,
+   "text": "brand",
+   "start": 21.613,
+   "end": 21.893
+  },
+  {
+   "i": 67,
+   "text": "ni",
+   "start": 21.893,
+   "end": 22.113
+  },
+  {
+   "i": 68,
+   "text": "K-Leather",
+   "start": 22.113,
+   "end": 22.433
+  },
+  {
+   "i": 70,
+   "text": "dia",
+   "start": 22.833,
+   "end": 23.133
+  },
+  {
+   "i": 71,
+   "text": "berharga",
+   "start": 23.133,
+   "end": 24.013
+  },
+  {
+   "i": 72,
+   "text": "RM369",
+   "start": 24.013,
+   "end": 26.113
+  },
+  {
+   "i": 73,
+   "text": "sahaja",
+   "start": 26.113,
+   "end": 27.093
+  },
+  {
+   "i": 74,
+   "text": "So",
+   "start": 27.093,
+   "end": 27.4
+  },
+  {
+   "i": 75,
+   "text": "siapa",
+   "start": 27.4,
+   "end": 27.76
+  },
+  {
+   "i": 76,
+   "text": "yang",
+   "start": 27.76,
+   "end": 27.86
+  },
+  {
+   "i": 77,
+   "text": "tak",
+   "start": 27.86,
+   "end": 27.98
+  },
+  {
+   "i": 78,
+   "text": "pernah",
+   "start": 27.98,
+   "end": 28.22
+  },
+  {
+   "i": 79,
+   "text": "try",
+   "start": 28.22,
+   "end": 28.48
+  },
+  {
+   "i": 80,
+   "text": "K-Leather",
+   "start": 28.48,
+   "end": 28.62
+  },
+  {
+   "i": 82,
+   "text": "And",
+   "start": 29.06,
+   "end": 29.487
+  },
+  {
+   "i": 83,
+   "text": "nak",
+   "start": 29.487,
+   "end": 29.687
+  },
+  {
+   "i": 84,
+   "text": "try",
+   "start": 29.687,
+   "end": 30.047
+  },
+  {
+   "i": 85,
+   "text": "model",
+   "start": 30.047,
+   "end": 30.447
+  },
+  {
+   "i": 86,
+   "text": "first",
+   "start": 30.447,
+   "end": 30.747
+  },
+  {
+   "i": 87,
+   "text": "grade",
+   "start": 30.747,
+   "end": 31.087
+  },
+  {
+   "i": 88,
+   "text": "Menggunakan",
+   "start": 31.087,
+   "end": 32.153
+  },
+  {
+   "i": 89,
+   "text": "Kangaroo",
+   "start": 32.153,
+   "end": 32.74
+  },
+  {
+   "i": 90,
+   "text": "punya",
+   "start": 32.74,
+   "end": 32.96
+  },
+  {
+   "i": 91,
+   "text": "leather",
+   "start": 32.96,
+   "end": 33.34
+  },
+  {
+   "i": 92,
+   "text": "Sebab",
+   "start": 33.34,
+   "end": 33.793
+  },
+  {
+   "i": 93,
+   "text": "Kangaroo",
+   "start": 33.793,
+   "end": 34.093
+  },
+  {
+   "i": 94,
+   "text": "leather",
+   "start": 34.093,
+   "end": 34.353
+  },
+  {
+   "i": 95,
+   "text": "ni",
+   "start": 34.353,
+   "end": 34.573
+  },
+  {
+   "i": 96,
+   "text": "Kasta",
+   "start": 34.573,
+   "end": 34.973
+  },
+  {
+   "i": 97,
+   "text": "dia",
+   "start": 34.973,
+   "end": 35.133
+  },
+  {
+   "i": 98,
+   "text": "memang",
+   "start": 35.133,
+   "end": 35.373
+  },
+  {
+   "i": 99,
+   "text": "paling",
+   "start": 35.373,
+   "end": 35.633
+  },
+  {
+   "i": 100,
+   "text": "tinggi",
+   "start": 35.633,
+   "end": 36.013
+  },
+  {
+   "i": 101,
+   "text": "lah.",
+   "start": 36.013,
+   "end": 36.133
+  },
+  {
+   "i": 102,
+   "text": "Leather",
+   "start": 36.133,
+   "end": 36.633
+  },
+  {
+   "i": 103,
+   "text": "paling",
+   "start": 36.633,
+   "end": 36.853
+  },
+  {
+   "i": 104,
+   "text": "lembut",
+   "start": 36.853,
+   "end": 37.493
+  },
+  {
+   "i": 105,
+   "text": "Paling",
+   "start": 37.493,
+   "end": 37.84
+  },
+  {
+   "i": 106,
+   "text": "ringan",
+   "start": 37.84,
+   "end": 38.18
+  },
+  {
+   "i": 107,
+   "text": "Paling",
+   "start": 38.18,
+   "end": 38.42
+  },
+  {
+   "i": 108,
+   "text": "sedap",
+   "start": 38.42,
+   "end": 38.72
+  },
+  {
+   "i": 109,
+   "text": "lah",
+   "start": 38.72,
+   "end": 38.867
+  },
+  {
+   "i": 111,
+   "text": "So",
+   "start": 38.873,
+   "end": 39.413
+  },
+  {
+   "i": 112,
+   "text": "datang",
+   "start": 39.413,
+   "end": 40.033
+  },
+  {
+   "i": 113,
+   "text": "dengan",
+   "start": 40.033,
+   "end": 40.233
+  },
+  {
+   "i": 114,
+   "text": "dua",
+   "start": 40.233,
+   "end": 40.433
+  },
+  {
+   "i": 115,
+   "text": "color",
+   "start": 40.433,
+   "end": 40.793
+  },
+  {
+   "i": 116,
+   "text": "Color",
+   "start": 40.793,
+   "end": 41.393
+  },
+  {
+   "i": 117,
+   "text": "yang",
+   "start": 41.393,
+   "end": 41.513
+  },
+  {
+   "i": 118,
+   "text": "pertama",
+   "start": 41.513,
+   "end": 41.893
+  },
+  {
+   "i": 119,
+   "text": "kita",
+   "start": 41.893,
+   "end": 42.273
+  },
+  {
+   "i": 120,
+   "text": "ada",
+   "start": 42.273,
+   "end": 42.633
+  },
+  {
+   "i": 121,
+   "text": "warna",
+   "start": 42.633,
+   "end": 43.033
+  },
+  {
+   "i": 122,
+   "text": "white",
+   "start": 43.033,
+   "end": 43.313
+  },
+  {
+   "i": 123,
+   "text": "lime",
+   "start": 43.313,
+   "end": 43.673
+  },
+  {
+   "i": 124,
+   "text": "Dan",
+   "start": 43.673,
+   "end": 43.933
+  },
+  {
+   "i": 125,
+   "text": "color",
+   "start": 43.933,
+   "end": 44.333
+  },
+  {
+   "i": 126,
+   "text": "yang",
+   "start": 44.333,
+   "end": 44.513
+  },
+  {
+   "i": 127,
+   "text": "kedua",
+   "start": 44.513,
+   "end": 45.013
+  },
+  {
+   "i": 128,
+   "text": "kita",
+   "start": 45.013,
+   "end": 45.553
+  },
+  {
+   "i": 129,
+   "text": "ada",
+   "start": 45.553,
+   "end": 46.253
+  },
+  {
+   "i": 130,
+   "text": "warna",
+   "start": 46.253,
+   "end": 46.853
+  },
+  {
+   "i": 131,
+   "text": "silver",
+   "start": 46.853,
+   "end": 47.333
+  },
+  {
+   "i": 132,
+   "text": "aqua",
+   "start": 47.333,
+   "end": 48.0
+  },
+  {
+   "i": 134,
+   "text": "Untuk",
+   "start": 48.0,
+   "end": 48.293
+  },
+  {
+   "i": 135,
+   "text": "bahagian",
+   "start": 48.293,
+   "end": 48.653
+  },
+  {
+   "i": 136,
+   "text": "upper",
+   "start": 48.653,
+   "end": 48.993
+  },
+  {
+   "i": 138,
+   "text": "dia",
+   "start": 49.0,
+   "end": 49.14
+  },
+  {
+   "i": 139,
+   "text": "menggunakan",
+   "start": 49.14,
+   "end": 49.58
+  },
+  {
+   "i": 140,
+   "text": "kangaroo",
+   "start": 49.58,
+   "end": 49.92
+  },
+  {
+   "i": 141,
+   "text": "leather",
+   "start": 49.92,
+   "end": 50.18
+  },
+  {
+   "i": 142,
+   "text": "Dan",
+   "start": 50.18,
+   "end": 50.5
+  },
+  {
+   "i": 143,
+   "text": "bahagian",
+   "start": 50.5,
+   "end": 50.92
+  },
+  {
+   "i": 144,
+   "text": "tepi",
+   "start": 50.92,
+   "end": 51.28
+  },
+  {
+   "i": 145,
+   "text": "dia",
+   "start": 51.28,
+   "end": 51.48
+  },
+  {
+   "i": 146,
+   "text": "menggunakan",
+   "start": 51.48,
+   "end": 52.3
+  },
+  {
+   "i": 147,
+   "text": "material",
+   "start": 52.3,
+   "end": 52.96
+  },
+  {
+   "i": 148,
+   "text": "mesh",
+   "start": 52.96,
+   "end": 53.58
+  },
+  {
+   "i": 149,
+   "text": "So",
+   "start": 53.58,
+   "end": 54.14
+  },
+  {
+   "i": 150,
+   "text": "dia",
+   "start": 54.14,
+   "end": 54.44
+  },
+  {
+   "i": 151,
+   "text": "memang",
+   "start": 54.44,
+   "end": 54.84
+  },
+  {
+   "i": 152,
+   "text": "ringan",
+   "start": 54.84,
+   "end": 55.4
+  },
+  {
+   "i": 153,
+   "text": "and",
+   "start": 55.4,
+   "end": 55.62
+  },
+  {
+   "i": 154,
+   "text": "memang",
+   "start": 55.62,
+   "end": 55.88
+  },
+  {
+   "i": 155,
+   "text": "sangat",
+   "start": 55.88,
+   "end": 56.22
+  },
+  {
+   "i": 156,
+   "text": "lembut",
+   "start": 56.22,
+   "end": 56.6
+  },
+  {
+   "i": 157,
+   "text": "lah",
+   "start": 56.6,
+   "end": 56.76
+  },
+  {
+   "i": 158,
+   "text": "Korang",
+   "start": 56.76,
+   "end": 57.373
+  },
+  {
+   "i": 159,
+   "text": "yang",
+   "start": 57.373,
+   "end": 57.493
+  },
+  {
+   "i": 160,
+   "text": "berkaki",
+   "start": 57.493,
+   "end": 57.893
+  },
+  {
+   "i": 161,
+   "text": "lebar",
+   "start": 57.893,
+   "end": 58.253
+  },
+  {
+   "i": 162,
+   "text": "tu",
+   "start": 58.253,
+   "end": 58.493
+  },
+  {
+   "i": 163,
+   "text": "memang",
+   "start": 58.493,
+   "end": 58.953
+  },
+  {
+   "i": 164,
+   "text": "best",
+   "start": 58.953,
+   "end": 59.313
+  },
+  {
+   "i": 165,
+   "text": "gila",
+   "start": 59.313,
+   "end": 59.533
+  },
+  {
+   "i": 166,
+   "text": "pakai",
+   "start": 59.533,
+   "end": 59.873
+  },
+  {
+   "i": 167,
+   "text": "Sebab",
+   "start": 59.873,
+   "end": 60.333
+  },
+  {
+   "i": 168,
+   "text": "model",
+   "start": 60.333,
+   "end": 60.733
+  },
+  {
+   "i": 169,
+   "text": "yang",
+   "start": 60.733,
+   "end": 61.053
+  },
+  {
+   "i": 170,
+   "text": "pakai",
+   "start": 61.053,
+   "end": 61.413
+  },
+  {
+   "i": 171,
+   "text": "leather",
+   "start": 61.413,
+   "end": 61.853
+  },
+  {
+   "i": 172,
+   "text": "lagi-lagi",
+   "start": 61.853,
+   "end": 62.133
+  },
+  {
+   "i": 174,
+   "text": "kangaroo",
+   "start": 62.333,
+   "end": 62.793
+  },
+  {
+   "i": 175,
+   "text": "ni",
+   "start": 62.793,
+   "end": 63.033
+  },
+  {
+   "i": 176,
+   "text": "Dia",
+   "start": 63.033,
+   "end": 63.313
+  },
+  {
+   "i": 177,
+   "text": "akan",
+   "start": 63.313,
+   "end": 63.673
+  },
+  {
+   "i": 178,
+   "text": "ikut",
+   "start": 63.673,
+   "end": 64.153
+  },
+  {
+   "i": 179,
+   "text": "bentuk",
+   "start": 64.153,
+   "end": 64.573
+  },
+  {
+   "i": 180,
+   "text": "kaki",
+   "start": 64.573,
+   "end": 64.853
+  },
+  {
+   "i": 181,
+   "text": "korang",
+   "start": 64.853,
+   "end": 65.153
+  },
+  {
+   "i": 182,
+   "text": "Lagi",
+   "start": 65.153,
+   "end": 65.593
+  },
+  {
+   "i": 183,
+   "text": "lama",
+   "start": 65.593,
+   "end": 65.873
+  },
+  {
+   "i": 184,
+   "text": "korang",
+   "start": 65.873,
+   "end": 66.193
+  },
+  {
+   "i": 185,
+   "text": "pakai",
+   "start": 66.193,
+   "end": 66.633
+  },
+  {
+   "i": 186,
+   "text": "Lagi",
+   "start": 66.633,
+   "end": 67.307
+  },
+  {
+   "i": 187,
+   "text": "sedap,",
+   "start": 67.307,
+   "end": 67.867
+  },
+  {
+   "i": 188,
+   "text": "lagi",
+   "start": 67.947,
+   "end": 68.247
+  },
+  {
+   "i": 189,
+   "text": "lembut",
+   "start": 68.247,
+   "end": 68.687
+  },
+  {
+   "i": 190,
+   "text": "So",
+   "start": 68.687,
+   "end": 69.3
+  },
+  {
+   "i": 191,
+   "text": "size",
+   "start": 69.3,
+   "end": 69.6
+  },
+  {
+   "i": 192,
+   "text": "available",
+   "start": 69.6,
+   "end": 70.0
+  },
+  {
+   "i": 193,
+   "text": "daripada",
+   "start": 70.0,
+   "end": 70.58
+  },
+  {
+   "i": 194,
+   "text": "Sizing",
+   "start": 70.58,
+   "end": 70.94
+  },
+  {
+   "i": 195,
+   "text": "37",
+   "start": 70.94,
+   "end": 71.44
+  },
+  {
+   "i": 196,
+   "text": "sampai",
+   "start": 71.44,
+   "end": 72.12
+  },
+  {
+   "i": 197,
+   "text": "sizing",
+   "start": 72.12,
+   "end": 72.46
+  },
+  {
+   "i": 198,
+   "text": "46",
+   "start": 72.46,
+   "end": 72.94
+  },
+  {
+   "i": 199,
+   "text": "So",
+   "start": 72.94,
+   "end": 73.44
+  },
+  {
+   "i": 200,
+   "text": "kalau",
+   "start": 73.44,
+   "end": 73.72
+  },
+  {
+   "i": 201,
+   "text": "korang",
+   "start": 73.72,
+   "end": 73.96
+  },
+  {
+   "i": 202,
+   "text": "nak",
+   "start": 73.96,
+   "end": 74.08
+  },
+  {
+   "i": 203,
+   "text": "Dapatkan,",
+   "start": 74.08,
+   "end": 74.84
+  },
+  {
+   "i": 204,
+   "text": "korang",
+   "start": 74.94,
+   "end": 75.22
+  },
+  {
+   "i": 205,
+   "text": "boleh",
+   "start": 75.22,
+   "end": 75.42
+  },
+  {
+   "i": 206,
+   "text": "dapatkan",
+   "start": 75.42,
+   "end": 76.12
+  },
+  {
+   "i": 207,
+   "text": "Dekat",
+   "start": 76.12,
+   "end": 76.68
+  },
+  {
+   "i": 208,
+   "text": "Asyraf",
+   "start": 76.68,
+   "end": 77.08
+  },
+  {
+   "i": 209,
+   "text": "Sports",
+   "start": 77.08,
+   "end": 77.46
+  }
+ ],
+ "cuts": [
+  0.0,
+  6.833,
+  7.167,
+  8.1,
+  12.267,
+  13.433,
+  19.467,
+  27.267,
+  29.333,
+  31.367,
+  32.3,
+  33.633,
+  37.633,
+  38.867,
+  41.2,
+  48.0,
+  49.0,
+  56.9,
+  66.9,
+  68.767,
+  73.333
+ ]
+}
