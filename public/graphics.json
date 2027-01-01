@@ -5,7 +5,7 @@
  {"type":"callout","from":75,"to":81,"text":"Kaki Lebar","sub":"Tak ada masalah"},
  {"type":"callout","from":86,"to":99,"text":"Ikut bentuk kaki","sub":"Lama-lama akan mengembang"},
  {"type":"callout","from":108,"to":111,"text":"Ringan","sub":"Tak berat"},
- {"type":"list","from":116,"to":126,"items":[{"at":116,"text":"Passing"},{"at":118,"text":"Shooting"},{"at":119,"text":"Contact memang sedap"}]},
+ {"type":"list","from":116,"to":126,"items":[{"at":116,"text":"Passing"},{"at":118,"text":"Shooting"},{"at":121,"text":"Contact memang sedap"}]},
  {"type":"list","from":131,"to":134,"items":[{"at":131,"text":"Midfield"},{"at":132,"text":"Defender"},{"at":134,"text":"Goalkeeper"}]},
  {"type":"callout","from":139,"to":147,"text":"Long ball & long pass","sub":"Sesuai pakai model ni"},
  {"type":"swatch","from":155,"to":157,"text":"Off-White","sub":"Warna 1","colors":["#F3EEDF","#B08A4A"]},
